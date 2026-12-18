@@ -1,0 +1,32 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DocHero from '@/components/sections/docs/DocHero.astro';
+import DocGrid, { type DocCard } from '@/components/sections/docs/DocGrid.astro';
+
+const cards: DocCard[] = [
+  {
+    title: 'Photography',
+    text: ['Photos are from Lummi and are free to use for personal and commercial projects under the Lummi licence. No attribution is required.'],
+    link: { label: 'Lummi licence', href: 'https://www.lummi.ai/licence' },
+  },
+  {
+    title: 'Video',
+    text: ['The hero video comes from Pexels and is free to use under the Pexels licence. No attribution is required.'],
+    link: { label: 'Pexels licence', href: 'https://www.pexels.com/license/' },
+  },
+  {
+    title: 'Fonts',
+    text: ['Plus Jakarta Sans, Host Grotesk and Geist Mono come from Google Fonts under the SIL Open Font License, free for commercial use. Astro downloads them at build time and serves them from your own site.'],
+    link: { label: 'SIL Open Font License', href: 'https://openfontlicense.org' },
+  },
+  {
+    title: 'Icons and logos',
+    text: ['All icons and the Avenira logo are custom SVGs made for this theme. Client logos are fictional placeholders. You may use and edit them freely.'],
+  },
+];
+---
+
+<BaseLayout page="licenses" title="Licenses" description="Licences for the photos, video, fonts and icons used in the Avenira Astro theme." noindex>
+  <DocHero eyebrow="Theme" title="Licenses" text="All graphical assets in this theme are licensed for personal and commercial use. If you'd like to use a specific asset, please check the license below." />
+  <DocGrid cards={cards} />
+</BaseLayout>

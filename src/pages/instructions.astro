@@ -1,0 +1,46 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DocHero from '@/components/sections/docs/DocHero.astro';
+import DocGrid, { type DocCard } from '@/components/sections/docs/DocGrid.astro';
+
+const cards: DocCard[] = [
+  {
+    title: 'Colours and type',
+    text: ['All colours, font sizes, line heights and spacing are CSS custom properties at the top of src/styles/avenira.css. Change a value once and it updates every page. Tablet and mobile sizes are set in the media queries of the same file.'],
+    link: { label: 'Open the style guide', href: '/style-guide' },
+  },
+  {
+    title: 'Fonts',
+    text: ['Fonts are loaded with the Astro Fonts API in astro.config.mjs. To swap a font, change its name there and keep the same CSS variable (--font-plus-jakarta-sans, --font-host-grotesk or --font-geist-mono), or rename the variable in the stylesheet.'],
+  },
+  {
+    title: 'Site settings',
+    text: ['The site name, navigation, header button, footer links, contact details, social links and cookie banner text live in src/config/site.json. Page sections are Astro components in src/components/sections, one folder per page.'],
+  },
+  {
+    title: 'Images',
+    text: ['Page images live in public/images: replace a file with your own under the same name, or change the path in the section component. Case and article images come from Strapi, so change them in the Strapi admin.'],
+  },
+  {
+    title: 'CMS content',
+    text: ['Case studies, insights and their authors are Strapi collections. Set STRAPI_URL (and STRAPI_API_TOKEN if your API is private) in .env and every list and detail page is built from Strapi. Each slug becomes the page address: /cases/your-slug or /insights/your-slug.', 'Without STRAPI_URL the site builds from the snapshot in src/data/cms. Run npm run cms:sync to refresh it, so the site can be built and deployed without a running Strapi. Rebuild the site after you publish new content.'],
+  },
+  {
+    title: 'Forms',
+    text: ['The contact, newsletter and subscribe forms show their success and error messages without a backend. Set PUBLIC_FORM_ENDPOINT in .env to the URL of your form service (Formspree, Basin, your own API...) and every form posts its fields there.'],
+  },
+  {
+    title: 'Interactions',
+    text: ['Animations run on GSAP. Add data-reveal with fade-up, stagger or scale for a soft opacity fade on scroll, or scrub for a character fade on large statements. Add data-parallax to an image wrapper for parallax. data-hero items fade in when the page loads, after the preloader on Home.'],
+  },
+  {
+    title: 'Preloader, hero video and cookie banner',
+    text: ['The preloader plays only on the Home page and the cookie banner appears there once visitors scroll past the hero. Both are in src/components/layout/Footer.astro: edit their text in src/config/site.json, or delete the markup to remove them. The Home hero video is in public/videos; keep a replacement short and under 4 MB, with an MP4, a WebM and a poster image.'],
+  },
+];
+---
+
+<BaseLayout page="instructions" title="Instructions" description="A short guide to making the Avenira Astro theme your own: colours, fonts, images, Strapi content, forms and interactions." noindex>
+  <DocHero eyebrow="Theme" title="Instructions" text="A short guide to making Avenira your own: colours, fonts, images, CMS content and interactions." />
+  <DocGrid cards={cards} />
+</BaseLayout>

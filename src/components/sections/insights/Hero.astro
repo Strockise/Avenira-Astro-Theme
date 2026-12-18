@@ -1,0 +1,87 @@
+---
+/** Insights hero, with the three newest featured insights (Strapi) as a list. */
+import { getFeaturedInsights, insightUrl } from '@/lib/cms';
+
+const top = await getFeaturedInsights(3);
+---
+
+<header class="panel">
+  <div class="page-hero is-ins">
+    <div class="page-hero-copy">
+      <nav aria-label="Breadcrumb" class="breadcrumbs">
+        <a href="/" class="breadcrumb-link">Home</a>
+        <div aria-hidden="true">/</div>
+        <div aria-current="page" class="breadcrumb-current">Insights</div>
+      </nav>
+      <div data-hero="eyebrow" class="pill-eyebrow">
+        <div class="pill-eyebrow-dot"></div>
+        <p class="pill-eyebrow-text">Insights · Updated weekly</p>
+      </div>
+      <h1 data-hero="title" class="page-hero-title">Practical thinking for work and life.</h1>
+      <div data-hero="summary" class="ins-lede">
+        <p class="page-hero-text">Short reads on the decisions owners, leaders and professionals are facing right now. No jargon, no gated PDFs.</p>
+        <div class="ins-sub">
+          <div class="contact-form w-form">
+            <form id="insights-subscribe" name="insights-subscribe" data-name="Insights Subscribe" method="post" class="ins-sub-form"><label for="ins-email" class="sr-only">Email address</label><input class="ins-sub-input w-input" maxlength="256" name="Email" data-name="Email" placeholder="Your email address" type="email" id="ins-email" required=""><input type="submit" data-wait="Please wait..." class="form-submit w-button" value="Get the briefing"></form>
+            <div class="ins-sub-success w-form-done">
+              <div>Thanks — you are subscribed to the monthly briefing.</div>
+            </div>
+            <div class="form-error w-form-fail">
+              <div>Oops! Something went wrong while submitting the form.</div>
+            </div>
+          </div>
+        </div>
+        <div class="ins-note">
+          <div class="avatar-stack"><img src="/images/avenira-testimonial-nyberg-avatar.webp" loading="lazy" alt="Avatar of client Nyberg" class="avatar-stack-image is-small"><img src="/images/avenira-testimonial-hayes-avatar.webp" loading="lazy" alt="Avatar of client Richard Hayes" class="avatar-stack-image is-small"><img src="/images/avenira-testimonial-berg-avatar.webp" loading="lazy" alt="Avatar of client Berg" class="avatar-stack-image is-small"></div>
+          <p>Read by 6,400+ owners and professionals monthly</p>
+        </div>
+        <div class="ins-topics">
+          <a href="#all-posts" class="ins-topic">Business strategy</a>
+          <a href="#all-posts" class="ins-topic">Operations &amp; finance</a>
+          <a href="#all-posts" class="ins-topic">Leadership coaching</a>
+          <a href="#all-posts" class="ins-topic">Personal &amp; career</a>
+        </div>
+      </div>
+    </div>
+    <aside aria-label="Most read this month" class="ins-top">
+      <div data-reveal="fade-up" class="ins-top-head">
+        <p>Most read this month</p>
+        <div class="list-head-link">
+          <a href="#all-posts" class="text-link">All articles</a>
+        </div>
+      </div>
+      <div class="w-dyn-list">
+        <div data-reveal="stagger" role="list" class="ins-top-list w-dyn-items">
+          {top.map((item) => (
+            <div role="listitem" class="w-dyn-item">
+              <a href={insightUrl(item)} class="ins-row w-inline-block">{item.data.mainImage && <img src={item.data.mainImage.src} loading="lazy" aria-label="ins-row-image" alt={item.data.title} class="ins-row-image" />}
+                <div>
+                  <div class="ins-row-meta">
+                    <div>{item.data.practice}</div>
+                    <div>·</div>
+                    <div>{item.data.readTime}</div>
+                  </div>
+                  <div aria-label="ins-row-title" class="ins-row-title">{item.data.title}</div>
+                </div>
+                <div class="ins-row-go">
+                  <div class="ins-row-go-icon"><svg aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7" stroke="currentColor" fill="none" viewBox="0 0 16 16" height="100%" width="100%">
+                      <path d="M4.5 11.5l7-7M5.5 4.5h6v6"></path>
+                    </svg></div>
+                </div>
+              </a>
+            </div>
+          ))}
+        </div>
+        {top.length === 0 && (
+            <div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+          )}
+      </div>
+      <div class="ins-top-foot">
+        <div class="ins-top-foot-value">48</div>
+        <p class="ins-top-foot-text">articles published this year by our 24 consultants</p>
+      </div>
+    </aside>
+  </div>
+</header>

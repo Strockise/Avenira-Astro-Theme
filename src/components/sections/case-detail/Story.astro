@@ -1,0 +1,37 @@
+---
+/** Case study story (rich text from Strapi) with the "Facing a similar decision?" card. */
+import { render } from 'astro:content';
+import Button from '@/components/ui/Button.astro';
+import type { Author, Case } from '@/lib/cms';
+
+interface Props {
+  item: Case;
+  partner?: Author;
+}
+
+const { item, partner } = Astro.props;
+const { Content } = await render(item);
+---
+
+<section class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div data-reveal="fade-up" class="article">
+        <div class="prose w-richtext"><Content /></div>
+        <aside class="aside-card">
+          <h3 class="aside-title">Facing a similar decision?</h3>
+          <p class="aside-text">Talk to the partner who led this work about a plan your business will actually use.</p>
+          <div class="byline">
+            <div class="byline-copy">
+              <div class="byline-name">{partner?.data.name}</div>
+              <div class="byline-role">Lead partner</div>
+            </div>
+          </div>
+          <div class="aside-button">
+            <Button href="/contact" text="Book a call" variant="on-dark" instance={['3b02df7e-09db-1b71-807d-398b0a8ae392']} />
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>

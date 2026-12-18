@@ -1,0 +1,31 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import DocHero from '@/components/sections/docs/DocHero.astro';
+import DocGrid, { type DocCard } from '@/components/sections/docs/DocGrid.astro';
+
+const cards: DocCard[] = [
+  {
+    title: 'Version 1.0, December 2026',
+    text: [
+      'The first release of Avenira for Astro, a consulting theme for business and personal advisers.',
+      'Seven pages: Home, About, Services, Pricing, Contact, Case Studies and Insights, plus a page for every case study and article.',
+      'Case studies, insights and authors are managed in Strapi, with a content snapshot so the site also builds without a running CMS.',
+      'A preloader, a hero background video, a cookie banner and scroll, scrub and parallax animations.',
+      'Style Guide, Licenses, Instructions and 404 pages, plus responsive layouts for desktop, tablet and mobile.',
+    ],
+  },
+  {
+    title: 'Updating your copy',
+    text: [
+      'Theme updates do not change sites that were already built from it. To get a new version, download the latest Avenira release and copy over the files you need.',
+      'Check this page before you start, so you know which pages, components and CMS fields changed in each release.',
+      'Your own content, colours and images stay as they are until you choose to copy something across.',
+    ],
+  },
+];
+---
+
+<BaseLayout page="changelog" title="Changelog" description="Release notes for the Avenira Astro theme." noindex>
+  <DocHero eyebrow="Theme updates" title="Changelog" text="Every update to the Avenira theme, newest first, so you can see what changed and when it changed." />
+  <DocGrid cards={cards} />
+</BaseLayout>

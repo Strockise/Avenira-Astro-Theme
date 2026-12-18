@@ -1,0 +1,29 @@
+---
+/** Insight body (rich text from Strapi) with the "Get the monthly briefing" card. */
+import { render } from 'astro:content';
+import Button from '@/components/ui/Button.astro';
+import type { Insight } from '@/lib/cms';
+
+interface Props {
+  item: Insight;
+}
+
+const { Content } = await render(Astro.props.item);
+---
+
+<section class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div data-reveal="fade-up" class="article">
+        <div class="prose w-richtext"><Content /></div>
+        <aside class="aside-card">
+          <h3 class="aside-title">Get the monthly briefing</h3>
+          <p class="aside-text">One short email a month on business and career decisions. No spam, unsubscribe any time.</p>
+          <div class="aside-button">
+            <Button href="/insights" text="Subscribe" variant="on-dark" instance={['d2fd8ff7-e685-5380-5a50-59decebd9da3']} />
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>

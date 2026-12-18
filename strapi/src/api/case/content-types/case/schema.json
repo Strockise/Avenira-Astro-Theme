@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cases",
+  "info": {
+    "singularName": "case",
+    "pluralName": "cases",
+    "displayName": "Case Study",
+    "description": "Client stories on /case-studies, /cases/[slug] and the Home page. Lists are sorted by Order."
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": {},
+  "attributes": {
+    "title": { "type": "string", "required": true, "maxLength": 160 },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "practice": { "type": "string", "required": true, "maxLength": 60 },
+    "shortTitle": { "type": "string", "required": true, "maxLength": 60 },
+    "client": { "type": "string", "required": true, "maxLength": 80 },
+    "duration": { "type": "string", "required": true, "maxLength": 40 },
+    "engagementLength": { "type": "string", "required": true, "maxLength": 80 },
+    "practicesInvolved": { "type": "string", "required": true, "maxLength": 80 },
+    "leadPartner": { "type": "relation", "relation": "manyToOne", "target": "api::author.author", "inversedBy": "cases" },
+    "summary": { "type": "text", "required": true, "maxLength": 300 },
+    "mainImage": { "type": "media", "multiple": false, "required": true, "allowedTypes": ["images"] },
+    "metrics": { "type": "component", "repeatable": true, "component": "shared.stat", "min": 3, "max": 3 },
+    "results": { "type": "component", "repeatable": true, "component": "shared.stat", "min": 4, "max": 4 },
+    "story": { "type": "richtext", "required": true },
+    "featuredOnHome": { "type": "boolean", "default": false, "required": true },
+    "order": { "type": "integer", "required": true, "min": 1 }
+  }
+}

@@ -1,0 +1,16 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Hero from "@/components/sections/pricing/Hero.astro";
+import Plans from "@/components/sections/pricing/Plans.astro";
+import Compare from "@/components/sections/pricing/Compare.astro";
+import Faq from "@/components/sections/pricing/Faq.astro";
+import Cta from "@/components/sections/shared/Cta.astro";
+---
+
+<BaseLayout page="pricing" title="Pricing" description="Clear, fixed fees agreed before we start. Compare personal sessions, business sprints and ongoing partnerships, each with a named lead and a refund promise.">
+  <Hero />
+  <Plans />
+  <Compare />
+  <Faq />
+  <Cta text="Book a free 30-minute call with a partner. No pitch — just an honest conversation about where you are and what you want next." />
+</BaseLayout>

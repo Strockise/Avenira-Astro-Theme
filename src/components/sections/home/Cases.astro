@@ -1,0 +1,98 @@
+---
+/** Home "Selected cases": case studies marked "Featured on Home" (Strapi), as an accordion. */
+import { caseNumber, caseUrl, getHomeCases } from '@/lib/cms';
+
+const cases = await getHomeCases();
+const total = caseNumber(cases.length - 1);
+---
+
+<section id="cases" class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div data-reveal="fade-up" class="cases-head">
+        <div class="cases-head-content">
+          <div class="pill-eyebrow">
+            <div class="pill-eyebrow-dot"></div>
+            <p class="pill-eyebrow-text">Selected cases</p>
+          </div>
+          <h2 class="cases-title">Results our clients still report on, years later.</h2>
+        </div>
+        <div class="cases-intro">
+          <p class="cases-intro-text">We measure success the way you do: in growth, margin and progress. A few recent stories, in our clients’ own numbers.</p>
+          <div data-reveal="stagger" class="cases-kpis">
+            <div class="cases-kpi">
+              <p class="cases-kpi-value">1,200+</p>
+              <p class="cases-kpi-label">Clients advised</p>
+            </div>
+            <div class="cases-kpi is-bordered">
+              <p class="cases-kpi-value">4</p>
+              <p class="cases-kpi-label">Practices</p>
+            </div>
+            <div class="cases-kpi is-bordered">
+              <p class="cases-kpi-value">100%</p>
+              <p class="cases-kpi-label">Senior-led</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cases-grid">
+        <div class="cases-collection w-dyn-list">
+          <div role="list" class="cases-list w-dyn-items">
+            {cases.map((item, i) => (
+              <div role="listitem" class="case-item w-dyn-item"><button type="button" class="case-row"><span class="case-number">{caseNumber(i)}</span><span class="case-title">{item.data.practice}</span><span class="case-duration">{item.data.duration}</span><span class="case-toggle">
+                    <div aria-hidden="true" class="case-toggle-line"></div>
+                    <div aria-hidden="true" class="case-toggle-line is-vertical"></div>
+                  </span></button>
+                <div class="case-body">
+                  <div class="case-body-inner">
+                    <div class="case-content">
+                      <p class="case-client">{item.data.title}</p>
+                      <p class="case-summary">{item.data.summary}</p>
+                      <div class="case-metrics">
+                        {item.data.metrics.map((metric) => (
+                          <div class="case-metric">
+                            <p class="case-metric-value">{metric.value}</p>
+                            <p class="case-metric-label">{metric.label}</p>
+                          </div>
+                        ))}
+                      </div>
+                      <div class="case-link-wrap">
+                        <a href={caseUrl(item)} class="text-link">Read the case</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="case-media">{item.data.mainImage && <img src={item.data.mainImage.src} loading="lazy" alt={item.data.shortTitle} class="case-media-image" />}
+                  <div class="case-media-shade"></div>
+                  <div class="case-media-top">
+                    <p class="chip is-dark">Case study</p>
+                    <div class="case-media-count">
+                      <p class="case-media-count-text">{caseNumber(i)}</p>
+                      <p class="case-media-count-text"> / {total}</p>
+                    </div>
+                  </div>
+                  <div class="case-card">
+                    <div class="case-card-info">
+                      <p class="case-card-label">{item.data.practice}</p>
+                      <p class="case-card-title">{item.data.shortTitle}</p>
+                    </div>
+                    <div class="case-card-stat">
+                      <p class="case-card-stat-value">{item.data.metrics[0]?.value}</p>
+                      <p class="case-card-stat-label">{item.data.metrics[0]?.label}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          {cases.length === 0 && (
+              <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+            )}
+        </div>
+        <div class="cases-media-spacer"></div>
+      </div>
+    </div>
+  </div>
+</section>

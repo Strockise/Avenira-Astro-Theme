@@ -1,0 +1,31 @@
+---
+/** Footer newsletter form. Submission is handled by src/scripts/forms.ts. */
+interface Props {
+  placeholder: string;
+  button: string;
+  success: string;
+  error: string;
+}
+
+const { placeholder, button, success, error } = Astro.props;
+---
+
+<div class="footer-form w-form">
+  <form id="newsletter-form" name="newsletter-form" data-name="Newsletter Form" method="post">
+    <label for="email" class="sr-only">Email Address</label>
+    <div class="footer-form-field">
+      <input class="footer-form-input w-input" maxlength="256" name="email" data-name="Email" aria-label="Email address" placeholder={placeholder} type="email" id="email" required="" /><input
+        type="submit"
+        data-wait="Please wait..."
+        class="footer-form-submit w-button"
+        value={button}
+      />
+    </div>
+  </form>
+  <div class="footer-form-success w-form-done">
+    <div>{success}</div>
+  </div>
+  <div class="footer-form-error w-form-fail">
+    <div>{error}</div>
+  </div>
+</div>

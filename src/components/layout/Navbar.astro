@@ -1,0 +1,55 @@
+---
+/**
+ * Site header. Links come from `src/config/site.json` (navigation, headerButton).
+ * The mobile menu open/close animation and the button hover are driven by the
+ * interactions runtime through the data-ix-* attributes below: keep them as they are.
+ */
+import site from '@/config/site.json';
+import { ixTarget, linkAttrs } from '@/lib/utils';
+
+const pathname = Astro.url.pathname;
+const NAV = '75c7a363-6b2c-5554-5cda-752468ca8b08';
+const NAV_INSTANCE = ['d7ca9b09-d724-e85b-aa22-f82dc40b6697'];
+const SMALL_BUTTON = 'cc0ba57c-108d-9685-9411-975c2fd56214';
+const SMALL_BUTTON_INSTANCE = [...NAV_INSTANCE, '75c7a363-6b2c-5554-5cda-752468ca8b1b'];
+const navTarget = (id: string) => ixTarget(NAV, `75c7a363-6b2c-5554-5cda-752468ca8b${id}`, NAV_INSTANCE);
+const buttonTarget = (id: string) => ixTarget(SMALL_BUTTON, `cc0ba57c-108d-9685-9411-975c2fd562${id}`, SMALL_BUTTON_INSTANCE);
+---
+
+<nav aria-label="Primary" data-ix-component-id={NAV} data-ix-variant-state="base" class="navbar">
+  <div class="navbar-inner">
+    <a aria-label={`${site.name} home`} {...linkAttrs('/', pathname, 'navbar-logo-link w-inline-block')}>
+      <img src="/images/avenira-logo-dark.svg" loading="lazy" alt={site.name} class="navbar-logo" />
+    </a>
+    <div id="navbar-menu" data-ix-target={navTarget('0c')} class="navbar-menu">
+      {site.navigation.map((link) => <a {...linkAttrs(link.url, pathname, 'navbar-link')}>{link.name}</a>)}
+    </div>
+    <div class="navbar-actions">
+      <div class="navbar-cta-wrap">
+        <a
+          data-ix-target={buttonTarget('14')}
+          data-ix-component-id={SMALL_BUTTON}
+          data-ix-variant-state="base"
+          {...linkAttrs(site.headerButton.url, pathname, 'button-small w-inline-block')}
+        >
+          <div class="button-text-mask">
+            <div data-ix-target={buttonTarget('16')} class="button-text">{site.headerButton.name}</div>
+            <div aria-hidden="true" data-ix-target={buttonTarget('17')} class="button-text is-hover">{site.headerButton.name}</div>
+          </div>
+        </a>
+      </div>
+      <button data-ix-target={navTarget('1c')} type="button" aria-label="Toggle menu" aria-controls="navbar-menu" class="navbar-menu-button">
+        <div data-ix-target={navTarget('1d')} class="navbar-menu-icon w-embed">
+          <svg width="100%" height="100%" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M1 4h16M1 9h16M1 14h16"></path>
+          </svg>
+        </div>
+        <div data-ix-target={navTarget('1e')} class="navbar-menu-icon is-close w-embed">
+          <svg width="100%" height="100%" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 3l12 12M15 3L3 15"></path>
+          </svg>
+        </div>
+      </button>
+    </div>
+  </div>
+</nav>

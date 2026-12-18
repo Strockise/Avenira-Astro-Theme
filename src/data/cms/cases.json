@@ -1,0 +1,401 @@
+[
+  {
+    "id": 5,
+    "documentId": "seed6",
+    "title": "Growing a regional bakery group from 3 to 11 sites",
+    "slug": "regional-bakery-group",
+    "practice": "Business strategy",
+    "shortTitle": "Regional bakery group",
+    "client": "Northfield Bakeries",
+    "duration": "30 months",
+    "engagementLength": "12 weeks + 27 months support",
+    "practicesInvolved": "Strategy, Leadership",
+    "leadPartner": {
+      "slug": "richard-hale"
+    },
+    "summary": "Built the growth plan, a site-selection model and a central kitchen, then coached the founder’s new management team.",
+    "mainImage": {
+      "url": "/cms/avenira-case-workshop.webp",
+      "alternativeText": "Regional bakery group",
+      "width": null,
+      "height": null
+    },
+    "metrics": [
+      {
+        "value": "3→11",
+        "label": "Sites"
+      },
+      {
+        "value": "×3.2",
+        "label": "Revenue"
+      },
+      {
+        "value": "6→11%",
+        "label": "Operating margin"
+      }
+    ],
+    "results": [
+      {
+        "value": "−20%",
+        "label": "Founder’s working week"
+      },
+      {
+        "value": "+220%",
+        "label": "Revenue growth over thirty months"
+      },
+      {
+        "value": "$2m",
+        "label": "Annual operating profit"
+      },
+      {
+        "value": "11%",
+        "label": "Operating margin, up from 6%"
+      }
+    ],
+    "story": "## The challenge\n\nNorthfield had three busy bakeries, a loyal local following and a founder who still started most days at 4am. Each site baked its own bread, ordered its own flour and kept its own books, so nothing about the business was easy to repeat.\n\nProfit had been flat for four years. The family had looked at new sites twice and walked away twice, afraid of losing the quality people came for. They asked us for a plan they could trust.\n\n## Our approach\n\nRichard Hale and two consultants spent the first three weeks in the bakeries, not in a meeting room. We followed every batch from flour delivery to the till and sat down with each site manager.\n\n- A growth plan with clear site criteria and a simple model to test every new location.\n- A central kitchen for doughs and fillings, so every site bakes the same bread.\n- Weekly numbers for each site, and coaching for a new three-person management team.\n\n<blockquote>“They spent more time in our bakeries in a month than our old advisers did in a year.” Richard Hayes, Founder, Northfield Bakeries</blockquote>\n\n## The outcome\n\nThe central kitchen opened in month five and the fourth site in month seven. Thirty months on, Northfield runs eleven sites, revenue is 3.2 times higher, margin is up from 6% to 11% and the founder works four days a week.\n\n<figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\"><div><img src=\"/cms/avenira-case-story-figure.webp\" alt=\"Bakery managers reviewing the growth plan together\"></div><figcaption>Site managers reviewing the first new site’s results in month eight.</figcaption></figure>\n\n## What we learned\n\nThe biggest gains came from doing less, not more. Two-thirds of the margin improvement came from the central kitchen and simpler ordering, not from raising prices or cutting staff.\n",
+    "featuredOnHome": true,
+    "order": 1
+  },
+  {
+    "id": 6,
+    "documentId": "seed7",
+    "title": "A five-month career move from banking into product",
+    "slug": "banking-to-product-career-move",
+    "practice": "Personal & career",
+    "shortTitle": "Banker turned product lead",
+    "client": "Private client",
+    "duration": "5 months",
+    "engagementLength": "5 months, 12 sessions",
+    "practicesInvolved": "Personal & career",
+    "leadPartner": {
+      "slug": "sofia-marin"
+    },
+    "summary": "Mapped transferable skills, rebuilt the CV and LinkedIn profile, and prepared for every interview along the way.",
+    "mainImage": {
+      "url": "/cms/avenira-case-career-move-v2.webp",
+      "alternativeText": "Banker turned product lead",
+      "width": null,
+      "height": null
+    },
+    "metrics": [
+      {
+        "value": "5 mo",
+        "label": "To a new role"
+      },
+      {
+        "value": "3",
+        "label": "Offers received"
+      },
+      {
+        "value": "12",
+        "label": "Coaching sessions"
+      }
+    ],
+    "results": [
+      {
+        "value": "5 mo",
+        "label": "From first session to signed offer"
+      },
+      {
+        "value": "3",
+        "label": "Offers from product teams"
+      },
+      {
+        "value": "+18%",
+        "label": "Base salary on the new role"
+      },
+      {
+        "value": "12",
+        "label": "Coaching sessions in total"
+      }
+    ],
+    "story": "## The challenge\n\nAfter nine years in corporate banking, our client knew she wanted to build products, not models. Every application she sent came back with the same answer: strong profile, no product experience.\n\n## Our approach\n\nWe started with what she had already done rather than what she lacked, and turned years of client work into product language hiring managers recognise.\n\n- A skills map linking banking projects to product outcomes.\n- A rebuilt CV and LinkedIn profile with three concrete case stories.\n- Mock interviews for every stage, from recruiter screen to final panel.\n\n<blockquote>“I stopped apologising for my background and started explaining why it made me better at the job.”</blockquote>\n\n## The outcome\n\nFive months after the first session she had three offers from product teams and accepted a senior role at a payments company, with a higher base salary than her banking job.\n\n## What we learned\n\nCareer changes rarely fail on skills. They fail on story. Once the story was clear, the interviews took care of themselves.\n",
+    "featuredOnHome": true,
+    "order": 2
+  },
+  {
+    "id": 7,
+    "documentId": "seed8",
+    "title": "Fixing cash flow for a 40-person design agency",
+    "slug": "design-agency-cash-flow",
+    "practice": "Operations & finance",
+    "shortTitle": "40-person design agency",
+    "client": "Studio Fennel",
+    "duration": "10 weeks",
+    "engagementLength": "10 weeks",
+    "practicesInvolved": "Operations & finance",
+    "leadPartner": {
+      "slug": "omar-haddad"
+    },
+    "summary": "Set up a 13-week cash forecast, tightened billing and re-priced the least profitable work without losing a client.",
+    "mainImage": {
+      "url": "/cms/avenira-case-design-agency-v2.webp",
+      "alternativeText": "40-person design agency",
+      "width": null,
+      "height": null
+    },
+    "metrics": [
+      {
+        "value": "+4pt",
+        "label": "Gross margin"
+      },
+      {
+        "value": "−38",
+        "label": "Debtor days"
+      },
+      {
+        "value": "13 wks",
+        "label": "Cash visibility"
+      }
+    ],
+    "results": [
+      {
+        "value": "−38",
+        "label": "Debtor days"
+      },
+      {
+        "value": "+4pt",
+        "label": "Gross margin"
+      },
+      {
+        "value": "13 wks",
+        "label": "Rolling cash visibility"
+      },
+      {
+        "value": "0",
+        "label": "Clients lost after re-pricing"
+      }
+    ],
+    "story": "## The challenge\n\nThe agency was busy, well known and short of cash every month end. Payroll was paid on time, but only because the founders kept delaying their own salaries.\n\n## Our approach\n\nWe looked at every project from proposal to final invoice and found the gaps between the work done and the money collected.\n\n- A 13-week cash forecast updated every Monday.\n- Stage billing and clear payment terms on every new proposal.\n- A pricing review of the ten least profitable retainers.\n\n<blockquote>“For the first time in years we know what next month looks like before it arrives.”</blockquote>\n\n## The outcome\n\nDebtor days fell by 38, gross margin rose by four points and the founders paid themselves in full every month from week eight onwards.\n\n## What we learned\n\nCash problems are usually billing problems in disguise. Small changes to when you invoice matter more than how much you charge.\n",
+    "featuredOnHome": true,
+    "order": 3
+  },
+  {
+    "id": 8,
+    "documentId": "seed9",
+    "title": "Coaching a first-time CEO through a year of fast growth",
+    "slug": "first-time-ceo-coaching",
+    "practice": "Leadership coaching",
+    "shortTitle": "First-time CEO, scale-up",
+    "client": "Brightpath Health",
+    "duration": "12 months",
+    "engagementLength": "12 months, fortnightly",
+    "practicesInvolved": "Leadership coaching",
+    "leadPartner": {
+      "slug": "daniel-brooks"
+    },
+    "summary": "Fortnightly coaching and two team offsites while the business doubled in size.",
+    "mainImage": {
+      "url": "/cms/avenira-case-first-time-ceo-v2.webp",
+      "alternativeText": "First-time CEO, scale-up",
+      "width": null,
+      "height": null
+    },
+    "metrics": [
+      {
+        "value": "2×",
+        "label": "Team size"
+      },
+      {
+        "value": "6",
+        "label": "Senior hires"
+      },
+      {
+        "value": "24",
+        "label": "Coaching sessions"
+      }
+    ],
+    "results": [
+      {
+        "value": "2×",
+        "label": "Team size in twelve months"
+      },
+      {
+        "value": "6",
+        "label": "Senior hires made"
+      },
+      {
+        "value": "24",
+        "label": "One-to-one sessions"
+      },
+      {
+        "value": "92%",
+        "label": "Team engagement score"
+      }
+    ],
+    "story": "## The challenge\n\nA founder became CEO overnight when the company raised its first large round. The team was about to double and he had never managed managers.\n\n## Our approach\n\nWe agreed three priorities for the year and met every two weeks to work on real decisions, not theory.\n\n- Fortnightly one-to-one coaching on live decisions.\n- A hiring plan and interview process for six senior roles.\n- Two leadership offsites to agree goals and ways of working.\n\n<blockquote>“Having someone in my corner who had done it before made every hard call easier.”</blockquote>\n\n## The outcome\n\nThe team doubled, six senior hires joined and stayed, and the leadership team ended the year with an engagement score of 92%.\n\n## What we learned\n\nNew leaders do not need more frameworks. They need a calm place to think before the decisions that matter.\n",
+    "featuredOnHome": true,
+    "order": 4
+  },
+  {
+    "id": 9,
+    "documentId": "seed10",
+    "title": "An investor-ready plan that raised £1.8m for a clinic group",
+    "slug": "clinic-group-investor-plan",
+    "practice": "Business strategy",
+    "shortTitle": "Private clinic group",
+    "client": "Cedar Clinics",
+    "duration": "8 weeks",
+    "engagementLength": "8 weeks",
+    "practicesInvolved": "Strategy, Finance",
+    "leadPartner": {
+      "slug": "richard-hale"
+    },
+    "summary": "Built the financial model, investor story and pitch materials that took three clinics to a funded expansion.",
+    "mainImage": {
+      "url": "/cms/avenira-case-clinic-group.webp",
+      "alternativeText": "Private clinic group",
+      "width": null,
+      "height": null
+    },
+    "metrics": [
+      {
+        "value": "£1.8m",
+        "label": "Raised"
+      },
+      {
+        "value": "8 wks",
+        "label": "Plan to pitch"
+      },
+      {
+        "value": "4",
+        "label": "New clinics funded"
+      }
+    ],
+    "results": [
+      {
+        "value": "£1.8m",
+        "label": "Raised from two investors"
+      },
+      {
+        "value": "8 wks",
+        "label": "From first meeting to pitch"
+      },
+      {
+        "value": "4",
+        "label": "New clinics funded"
+      },
+      {
+        "value": "3 yrs",
+        "label": "Detailed financial model"
+      }
+    ],
+    "story": "## The challenge\n\nCedar ran three profitable clinics and wanted to open four more. Banks were cautious and the founders had never pitched to investors.\n\n## Our approach\n\nWe built the plan the way an investor would read it: the market, the numbers and the people, in that order.\n\n- A three-year financial model with clear assumptions.\n- A short investor story and a ten-slide pitch.\n- Practice sessions with two friendly investors before the real meetings.\n\n<blockquote>“The plan answered questions before investors had a chance to ask them.”</blockquote>\n\n## The outcome\n\nCedar raised £1.8m from two investors within four months of the first pitch, enough to fund four new clinics.\n\n## What we learned\n\nInvestors fund clarity. A simple model everyone understands beats a complex one nobody trusts.\n",
+    "featuredOnHome": false,
+    "order": 5
+  },
+  {
+    "id": 10,
+    "documentId": "seed11",
+    "title": "Launching an independent consultancy in three months",
+    "slug": "independent-consultancy-launch",
+    "practice": "Personal & career",
+    "shortTitle": "Independent consultant",
+    "client": "Private client",
+    "duration": "3 months",
+    "engagementLength": "3 months, 8 sessions",
+    "practicesInvolved": "Personal & career",
+    "leadPartner": {
+      "slug": "sofia-marin"
+    },
+    "summary": "Turned twenty years of corporate experience into a clear offer, fair prices and a first set of paying clients.",
+    "mainImage": {
+      "url": "/cms/avenira-case-consultancy-launch-v2.webp",
+      "alternativeText": "Independent consultant",
+      "width": null,
+      "height": null
+    },
+    "metrics": [
+      {
+        "value": "3 mo",
+        "label": "To launch"
+      },
+      {
+        "value": "14",
+        "label": "Clients in year one"
+      },
+      {
+        "value": "8",
+        "label": "Coaching sessions"
+      }
+    ],
+    "results": [
+      {
+        "value": "3 mo",
+        "label": "From idea to first invoice"
+      },
+      {
+        "value": "14",
+        "label": "Clients in year one"
+      },
+      {
+        "value": "2×",
+        "label": "Previous salary in year two"
+      },
+      {
+        "value": "8",
+        "label": "Coaching sessions"
+      }
+    ],
+    "story": "## The challenge\n\nAfter a restructuring, an operations director wanted to work for herself but did not know what to sell or what to charge.\n\n## Our approach\n\nWe narrowed twenty years of experience down to one clear offer for one type of client.\n\n- A focused offer and three fixed-price packages.\n- A simple website and LinkedIn plan.\n- Scripts and practice for the first ten sales conversations.\n\n<blockquote>“I went from ‘I could do anything’ to ‘this is exactly what I do’, and clients finally understood it.”</blockquote>\n\n## The outcome\n\nShe invoiced her first client in month three and worked with fourteen clients in her first year.\n\n## What we learned\n\nThe narrower the offer, the faster the first sale.\n",
+    "featuredOnHome": false,
+    "order": 6
+  },
+  {
+    "id": 11,
+    "documentId": "seed12",
+    "title": "Succession planning for a family-owned manufacturer",
+    "slug": "family-manufacturer-succession",
+    "practice": "Leadership coaching",
+    "shortTitle": "Family manufacturer",
+    "client": "Holloway Engineering",
+    "duration": "18 months",
+    "engagementLength": "18 months",
+    "practicesInvolved": "Leadership, Strategy",
+    "leadPartner": {
+      "slug": "daniel-brooks"
+    },
+    "summary": "Designed an 18-month handover plan and coached three family successors into new leadership roles.",
+    "mainImage": {
+      "url": "/cms/avenira-case-family-succession.webp",
+      "alternativeText": "Family manufacturer",
+      "width": null,
+      "height": null
+    },
+    "metrics": [
+      {
+        "value": "18 mo",
+        "label": "Handover plan"
+      },
+      {
+        "value": "3",
+        "label": "Successors coached"
+      },
+      {
+        "value": "0",
+        "label": "Key staff lost"
+      }
+    ],
+    "results": [
+      {
+        "value": "18 mo",
+        "label": "Structured handover"
+      },
+      {
+        "value": "3",
+        "label": "Successors coached"
+      },
+      {
+        "value": "0",
+        "label": "Key staff lost"
+      },
+      {
+        "value": "+9%",
+        "label": "Revenue during handover"
+      }
+    ],
+    "story": "## The challenge\n\nThe founder of a 60-year-old manufacturer wanted to step back, but three family members each expected to run the business.\n\n## Our approach\n\nWe separated family decisions from business decisions and gave each successor a clear role to grow into.\n\n- An 18-month handover plan with clear milestones.\n- Individual coaching for each of the three successors.\n- A family charter agreed by everyone at the table.\n\n<blockquote>“We kept the business and we kept the family. That was all we asked for.”</blockquote>\n\n## The outcome\n\nThe handover finished on time, no key staff left and revenue grew by 9% during the transition.\n\n## What we learned\n\nSuccession is a people project first and a legal project second.\n",
+    "featuredOnHome": false,
+    "order": 7
+  }
+]

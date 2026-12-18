@@ -1,0 +1,107 @@
+---
+/** Home "Insights": the three newest featured insights (Strapi): one large post and two cards. */
+import { getFeaturedInsights, insightUrl } from '@/lib/cms';
+
+const featured = await getFeaturedInsights(3);
+const big = featured.slice(0, 1);
+const second = featured.slice(1, 2);
+const third = featured.slice(2, 3);
+---
+
+<div id="insights" class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div data-reveal="fade-up" class="head-row">
+        <div class="head-row-content">
+          <div class="section-eyebrow">
+            <div class="section-eyebrow-dot"></div>
+            <p class="section-eyebrow-text">Insights</p>
+          </div>
+          <h2 class="heading-style-h2 is-spaced">Latest thinking from our partners</h2>
+          <p class="head-row-text">Short, practical reads on the decisions owners, leaders and professionals face right now.</p>
+        </div>
+        <a data-ix-target="[[[&quot;eb6aca2f-ece9-d9ed-0ea7-8942681686b2&quot;,&quot;eb6aca2f-ece9-d9ed-0ea7-8942681686b2&quot;],[&quot;975a5380-b7c1-b552-5167-910dd1538e0e&quot;]]]" data-ix-component-id="eb6aca2f-ece9-d9ed-0ea7-8942681686b2" data-ix-variant-state="base" href="/insights" class="button-pill w-inline-block">
+          <div class="button-text-mask">
+            <div data-ix-target="[[[&quot;eb6aca2f-ece9-d9ed-0ea7-8942681686b2&quot;,&quot;eb6aca2f-ece9-d9ed-0ea7-8942681686b4&quot;],[&quot;975a5380-b7c1-b552-5167-910dd1538e0e&quot;]]]" class="button-text">View all</div>
+            <div aria-hidden="true" data-ix-target="[[[&quot;eb6aca2f-ece9-d9ed-0ea7-8942681686b2&quot;,&quot;eb6aca2f-ece9-d9ed-0ea7-8942681686b5&quot;],[&quot;975a5380-b7c1-b552-5167-910dd1538e0e&quot;]]]" class="button-text is-hover">View all</div>
+          </div>
+        </a>
+      </div>
+      <div data-reveal="fade-up" class="insights-grid">
+        <div class="post-big-list w-dyn-list">
+          <div role="list" class="post-fill w-dyn-items">
+            {big.map((item) => (
+            <div role="listitem" class="post-fill w-dyn-item">
+              <a href={insightUrl(item)} class="post-big w-inline-block">{item.data.mainImage && <img src={item.data.mainImage.src} loading="lazy" alt={item.data.title} class="post-big-image" />}
+                <div class="post-big-shade"></div>
+                <div class="post-big-meta">
+                  <p aria-label="chip" class="chip">{item.data.practice}</p>
+                  <p aria-label="post-big-read" class="post-big-read">{item.data.readTime}</p>
+                </div>
+                <h3 aria-label="post-big-title" class="post-big-title">{item.data.title}</h3>
+              </a>
+            </div>
+          ))}
+          </div>
+          {big.length === 0 && (
+              <div class="w-dyn-empty">
+                <div>No items found.</div>
+              </div>
+            )}
+        </div>
+        <div class="post-col">
+          <div class="post-fill w-dyn-list">
+            <div role="list" class="post-fill w-dyn-items">
+              {second.map((item) => (
+                <div role="listitem" class="post-fill w-dyn-item">
+                  <a href={insightUrl(item)} class="post-card w-inline-block">
+                    <div class="post-card-text">
+                      <p aria-label="chip" class="chip">{item.data.practice}</p>
+                      <h3 aria-label="post-card-title" class="post-card-title">{item.data.title}</h3>
+                      <p aria-label="post-card-excerpt" class="post-card-excerpt">{item.data.excerpt}</p><span class="post-card-read"><span>Read</span>
+                        <div class="post-card-read-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4.5 11.5l7-7M5.5 4.5h6v6"></path>
+                          </svg></div>
+                      </span>
+                    </div>
+                    <div class="post-card-media">{item.data.mainImage && <img src={item.data.mainImage.src} loading="lazy" alt={item.data.title} class="post-card-image" />}</div>
+                  </a>
+                </div>
+              ))}
+            </div>
+            {second.length === 0 && (
+                <div class="w-dyn-empty">
+                  <div>No items found.</div>
+                </div>
+              )}
+          </div>
+          <div class="post-fill w-dyn-list">
+            <div role="list" class="post-fill w-dyn-items">
+              {third.map((item) => (
+                <div role="listitem" class="post-fill w-dyn-item">
+                  <a href={insightUrl(item)} class="post-card is-butter w-inline-block">
+                    <div class="post-card-text">
+                      <p aria-label="chip" class="chip">{item.data.practice}</p>
+                      <h3 aria-label="post-card-title" class="post-card-title">{item.data.title}</h3>
+                      <p aria-label="post-card-excerpt" class="post-card-excerpt">{item.data.excerpt}</p><span class="post-card-read"><span>Read</span>
+                        <div class="post-card-read-icon w-embed"><svg width="100%" height="100%" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4.5 11.5l7-7M5.5 4.5h6v6"></path>
+                          </svg></div>
+                      </span>
+                    </div>
+                    <div class="post-card-media">{item.data.mainImage && <img src={item.data.mainImage.src} loading="lazy" alt={item.data.title} class="post-card-image" />}</div>
+                  </a>
+                </div>
+              ))}
+            </div>
+            {third.length === 0 && (
+                <div class="w-dyn-empty">
+                  <div>No items found.</div>
+                </div>
+              )}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

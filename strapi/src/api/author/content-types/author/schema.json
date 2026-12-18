@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "authors",
+  "info": {
+    "singularName": "author",
+    "pluralName": "authors",
+    "displayName": "Author",
+    "description": "Partners who write Insights and lead Case Studies."
+  },
+  "options": { "draftAndPublish": false },
+  "pluginOptions": {},
+  "attributes": {
+    "name": { "type": "string", "required": true, "maxLength": 80 },
+    "slug": { "type": "uid", "targetField": "name", "required": true },
+    "role": { "type": "string", "required": true, "maxLength": 80 },
+    "photo": { "type": "media", "multiple": false, "allowedTypes": ["images"] },
+    "insights": { "type": "relation", "relation": "oneToMany", "target": "api::insight.insight", "mappedBy": "author" },
+    "cases": { "type": "relation", "relation": "oneToMany", "target": "api::case.case", "mappedBy": "leadPartner" }
+  }
+}

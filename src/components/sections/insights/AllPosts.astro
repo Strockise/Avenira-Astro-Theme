@@ -1,0 +1,27 @@
+---
+/** Insights "All articles": every insight, newest first (Strapi). */
+import InsightCard from '@/components/cms/InsightCard.astro';
+import { getInsights } from '@/lib/cms';
+
+const posts = await getInsights();
+---
+
+<section id="all-posts" class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div data-reveal="fade-up" class="list-head">
+        <h2 class="list-title">Latest articles</h2>
+      </div>
+      <div class="w-dyn-list">
+        <div data-reveal="stagger" role="list" class="case-cards w-dyn-items">
+          {posts.map((item) => <InsightCard item={item} />)}
+        </div>
+        {posts.length === 0 && (
+            <div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+          )}
+      </div>
+    </div>
+  </div>
+</section>

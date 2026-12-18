@@ -1,0 +1,35 @@
+---
+/** Insight article page: one page per insight in Strapi (/insights/<slug>). */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/sections/insight-detail/Hero.astro';
+import Article from '@/components/sections/insight-detail/Article.astro';
+import Related from '@/components/sections/insight-detail/Related.astro';
+import Cta from '@/components/sections/shared/Cta.astro';
+import { getAuthor, getInsights, type Insight } from '@/lib/cms';
+
+export async function getStaticPaths() {
+  return (await getInsights()).map((item) => ({ params: { slug: item.data.slug }, props: { item } }));
+}
+
+interface Props {
+  item: Insight;
+}
+
+const { item } = Astro.props;
+const author = await getAuthor(item.data.author);
+---
+
+<BaseLayout
+  page="insight-detail"
+  title={item.data.title}
+  description={item.data.excerpt}
+  image={item.data.mainImage?.src}
+  imageAlt={item.data.mainImage ? item.data.title : undefined}
+  type="article"
+  publishedTime={item.data.publishDate}
+>
+  <Hero item={item} author={author} />
+  <Article item={item} />
+  <Related item={item} />
+  <Cta />
+</BaseLayout>

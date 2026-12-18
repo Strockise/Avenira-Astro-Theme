@@ -1,0 +1,25 @@
+---
+/** Case study results band (four headline numbers). */
+import type { Case } from '@/lib/cms';
+
+interface Props {
+  item: Case;
+}
+
+const { results } = Astro.props.item.data;
+---
+
+<section class="panel is-ink">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div data-reveal="stagger" class="results">
+        {results.map((result) => (
+          <div class="result">
+            <div class="result-value">{result.value}</div>
+            <div class="result-label">{result.label}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

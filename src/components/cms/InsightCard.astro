@@ -1,0 +1,38 @@
+---
+/** Insight card (Insights page and "Related reading"): image, practice chip, title, excerpt, read time and date. */
+import { formatDate, insightUrl, type Insight } from '@/lib/cms';
+
+interface Props {
+  item: Insight;
+}
+
+const { item } = Astro.props;
+const href = insightUrl(item);
+---
+
+<div role="listitem" class="w-dyn-item">
+  <div class="ccard">
+    <a href={href} class="ccard-media-link w-inline-block">
+      <div class="ccard-media">{item.data.mainImage && <img src={item.data.mainImage.src} loading="lazy" aria-label="ccard-image" alt={item.data.title} class="ccard-image" />}
+        <div aria-label="chip" class="chip is-overlay">{item.data.practice}</div>
+        <div class="ccard-go">
+          <div class="ccard-go-icon"><svg aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7" stroke="currentColor" fill="none" viewBox="0 0 16 16" height="100%" width="100%">
+              <path d="M4.5 11.5l7-7M5.5 4.5h6v6"></path>
+            </svg></div>
+        </div>
+      </div>
+    </a>
+    <a href={href} class="ccard-title-link w-inline-block">
+      <h3 aria-label="ccard-title" class="ccard-title">{item.data.title}</h3>
+    </a>
+    <p class="ccard-text">{item.data.excerpt}</p>
+    <div class="ccard-meta">
+      <div class="ccard-meta-item">
+        <div>{item.data.readTime}</div>
+      </div>
+      <div class="ccard-meta-item">
+        <div>{formatDate(item.data.publishDate)}</div>
+      </div>
+    </div>
+  </div>
+</div>

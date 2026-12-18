@@ -1,0 +1,24 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Hero from "@/components/sections/services/Hero.astro";
+import Strategy from "@/components/sections/services/Strategy.astro";
+import Operations from "@/components/sections/services/Operations.astro";
+import Leadership from "@/components/sections/services/Leadership.astro";
+import Career from "@/components/sections/services/Career.astro";
+import Clients from "@/components/sections/services/Clients.astro";
+import Approach from "@/components/sections/services/Approach.astro";
+import Faq from "@/components/sections/services/Faq.astro";
+import Cta from "@/components/sections/shared/Cta.astro";
+---
+
+<BaseLayout page="services" title="Services" description="Business strategy, operations and finance, leadership coaching and career consulting, each led by a senior Avenira adviser who has done the work before.">
+  <Hero />
+  <Strategy />
+  <Operations />
+  <Leadership />
+  <Career />
+  <Clients />
+  <Approach />
+  <Faq />
+  <Cta text="Book a free 30-minute call with a senior adviser. No pitch deck — just an honest conversation about where you are and where you want to go." />
+</BaseLayout>

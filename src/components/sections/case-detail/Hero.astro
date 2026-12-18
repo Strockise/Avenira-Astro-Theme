@@ -1,0 +1,52 @@
+---
+/** Case study header: breadcrumbs, title, key facts and main image. */
+import type { Author, Case } from '@/lib/cms';
+
+interface Props {
+  item: Case;
+  partner?: Author;
+}
+
+const { item, partner } = Astro.props;
+const { data } = item;
+---
+
+<header class="panel">
+  <div class="dhero">
+    <nav aria-label="Breadcrumb" class="breadcrumbs">
+      <a href="/" class="breadcrumb-link">Home</a>
+      <div aria-hidden="true">/</div>
+      <a href="/case-studies" class="breadcrumb-link">Case studies</a>
+      <div aria-hidden="true">/</div>
+      <div aria-current="page" class="breadcrumb-current">{data.practice}</div>
+    </nav>
+    <div class="dhero-top">
+      <div class="dhero-copy">
+        <div data-hero="eyebrow" class="pill-eyebrow">
+          <div class="pill-eyebrow-dot"></div>
+          <div class="pill-eyebrow-text">{data.practice}</div>
+        </div>
+        <h1 data-hero="title" class="page-hero-title is-detail">{data.title}</h1>
+      </div>
+      <div class="dmeta">
+        <div class="dmeta-item">
+          <div class="dmeta-label">Client</div>
+          <div class="dmeta-value">{data.client}</div>
+        </div>
+        <div class="dmeta-item is-even">
+          <div class="dmeta-label">Duration</div>
+          <div class="dmeta-value">{data.engagementLength}</div>
+        </div>
+        <div class="dmeta-item">
+          <div class="dmeta-label">Practices</div>
+          <div class="dmeta-value">{data.practicesInvolved}</div>
+        </div>
+        <div class="dmeta-item is-even">
+          <div class="dmeta-label">Lead partner</div>
+          <div class="dmeta-value">{partner?.data.name}</div>
+        </div>
+      </div>
+    </div>
+    <div data-parallax="true" data-hero="visual" class="dhero-media">{data.mainImage && <img src={data.mainImage.src} loading="lazy" alt={data.title} class="dhero-image" />}</div>
+  </div>
+</header>

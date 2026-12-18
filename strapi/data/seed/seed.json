@@ -1,0 +1,452 @@
+{
+  "authors": [
+    {
+      "name": "Richard Hale",
+      "slug": "richard-hale",
+      "role": "Partner, Business strategy",
+      "photo": "avenira-partner-richard-hale.webp"
+    },
+    {
+      "name": "Daniel Brooks",
+      "slug": "daniel-brooks",
+      "role": "Founding partner, Leadership",
+      "photo": "avenira-founder-portrait-v2.webp"
+    },
+    {
+      "name": "Sofia Marin",
+      "slug": "sofia-marin",
+      "role": "Partner, Personal & career",
+      "photo": "avenira-avatar-team-2.webp"
+    },
+    {
+      "name": "Omar Haddad",
+      "slug": "omar-haddad",
+      "role": "Partner, Operations & finance",
+      "photo": "avenira-avatar-team-3.webp"
+    }
+  ],
+  "cases": [
+    {
+      "title": "Growing a regional bakery group from 3 to 11 sites",
+      "slug": "regional-bakery-group",
+      "practice": "Business strategy",
+      "shortTitle": "Regional bakery group",
+      "client": "Northfield Bakeries",
+      "duration": "30 months",
+      "engagementLength": "12 weeks + 27 months support",
+      "practicesInvolved": "Strategy, Leadership",
+      "leadPartner": "richard-hale",
+      "summary": "Built the growth plan, a site-selection model and a central kitchen, then coached the founder’s new management team.",
+      "mainImage": "avenira-case-workshop.webp",
+      "metrics": [
+        {
+          "value": "3→11",
+          "label": "Sites"
+        },
+        {
+          "value": "×3.2",
+          "label": "Revenue"
+        },
+        {
+          "value": "6→11%",
+          "label": "Operating margin"
+        }
+      ],
+      "results": [
+        {
+          "value": "−20%",
+          "label": "Founder’s working week"
+        },
+        {
+          "value": "+220%",
+          "label": "Revenue growth over thirty months"
+        },
+        {
+          "value": "$2m",
+          "label": "Annual operating profit"
+        },
+        {
+          "value": "11%",
+          "label": "Operating margin, up from 6%"
+        }
+      ],
+      "story": "## The challenge\n\nNorthfield had three busy bakeries, a loyal local following and a founder who still started most days at 4am. Each site baked its own bread, ordered its own flour and kept its own books, so nothing about the business was easy to repeat.\n\nProfit had been flat for four years. The family had looked at new sites twice and walked away twice, afraid of losing the quality people came for. They asked us for a plan they could trust.\n\n## Our approach\n\nRichard Hale and two consultants spent the first three weeks in the bakeries, not in a meeting room. We followed every batch from flour delivery to the till and sat down with each site manager.\n\n- A growth plan with clear site criteria and a simple model to test every new location.\n- A central kitchen for doughs and fillings, so every site bakes the same bread.\n- Weekly numbers for each site, and coaching for a new three-person management team.\n\n<blockquote>“They spent more time in our bakeries in a month than our old advisers did in a year.” Richard Hayes, Founder, Northfield Bakeries</blockquote>\n\n## The outcome\n\nThe central kitchen opened in month five and the fourth site in month seven. Thirty months on, Northfield runs eleven sites, revenue is 3.2 times higher, margin is up from 6% to 11% and the founder works four days a week.\n\n<figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\"><div><img src=\"seed:avenira-case-story-figure.webp\" alt=\"Bakery managers reviewing the growth plan together\"></div><figcaption>Site managers reviewing the first new site’s results in month eight.</figcaption></figure>\n\n## What we learned\n\nThe biggest gains came from doing less, not more. Two-thirds of the margin improvement came from the central kitchen and simpler ordering, not from raising prices or cutting staff.\n",
+      "featuredOnHome": true,
+      "order": 1
+    },
+    {
+      "title": "A five-month career move from banking into product",
+      "slug": "banking-to-product-career-move",
+      "practice": "Personal & career",
+      "shortTitle": "Banker turned product lead",
+      "client": "Private client",
+      "duration": "5 months",
+      "engagementLength": "5 months, 12 sessions",
+      "practicesInvolved": "Personal & career",
+      "leadPartner": "sofia-marin",
+      "summary": "Mapped transferable skills, rebuilt the CV and LinkedIn profile, and prepared for every interview along the way.",
+      "mainImage": "avenira-case-career-move-v2.webp",
+      "metrics": [
+        {
+          "value": "5 mo",
+          "label": "To a new role"
+        },
+        {
+          "value": "3",
+          "label": "Offers received"
+        },
+        {
+          "value": "12",
+          "label": "Coaching sessions"
+        }
+      ],
+      "results": [
+        {
+          "value": "5 mo",
+          "label": "From first session to signed offer"
+        },
+        {
+          "value": "3",
+          "label": "Offers from product teams"
+        },
+        {
+          "value": "+18%",
+          "label": "Base salary on the new role"
+        },
+        {
+          "value": "12",
+          "label": "Coaching sessions in total"
+        }
+      ],
+      "story": "## The challenge\n\nAfter nine years in corporate banking, our client knew she wanted to build products, not models. Every application she sent came back with the same answer: strong profile, no product experience.\n\n## Our approach\n\nWe started with what she had already done rather than what she lacked, and turned years of client work into product language hiring managers recognise.\n\n- A skills map linking banking projects to product outcomes.\n- A rebuilt CV and LinkedIn profile with three concrete case stories.\n- Mock interviews for every stage, from recruiter screen to final panel.\n\n<blockquote>“I stopped apologising for my background and started explaining why it made me better at the job.”</blockquote>\n\n## The outcome\n\nFive months after the first session she had three offers from product teams and accepted a senior role at a payments company, with a higher base salary than her banking job.\n\n## What we learned\n\nCareer changes rarely fail on skills. They fail on story. Once the story was clear, the interviews took care of themselves.\n",
+      "featuredOnHome": true,
+      "order": 2
+    },
+    {
+      "title": "Fixing cash flow for a 40-person design agency",
+      "slug": "design-agency-cash-flow",
+      "practice": "Operations & finance",
+      "shortTitle": "40-person design agency",
+      "client": "Studio Fennel",
+      "duration": "10 weeks",
+      "engagementLength": "10 weeks",
+      "practicesInvolved": "Operations & finance",
+      "leadPartner": "omar-haddad",
+      "summary": "Set up a 13-week cash forecast, tightened billing and re-priced the least profitable work without losing a client.",
+      "mainImage": "avenira-case-design-agency-v2.webp",
+      "metrics": [
+        {
+          "value": "+4pt",
+          "label": "Gross margin"
+        },
+        {
+          "value": "−38",
+          "label": "Debtor days"
+        },
+        {
+          "value": "13 wks",
+          "label": "Cash visibility"
+        }
+      ],
+      "results": [
+        {
+          "value": "−38",
+          "label": "Debtor days"
+        },
+        {
+          "value": "+4pt",
+          "label": "Gross margin"
+        },
+        {
+          "value": "13 wks",
+          "label": "Rolling cash visibility"
+        },
+        {
+          "value": "0",
+          "label": "Clients lost after re-pricing"
+        }
+      ],
+      "story": "## The challenge\n\nThe agency was busy, well known and short of cash every month end. Payroll was paid on time, but only because the founders kept delaying their own salaries.\n\n## Our approach\n\nWe looked at every project from proposal to final invoice and found the gaps between the work done and the money collected.\n\n- A 13-week cash forecast updated every Monday.\n- Stage billing and clear payment terms on every new proposal.\n- A pricing review of the ten least profitable retainers.\n\n<blockquote>“For the first time in years we know what next month looks like before it arrives.”</blockquote>\n\n## The outcome\n\nDebtor days fell by 38, gross margin rose by four points and the founders paid themselves in full every month from week eight onwards.\n\n## What we learned\n\nCash problems are usually billing problems in disguise. Small changes to when you invoice matter more than how much you charge.\n",
+      "featuredOnHome": true,
+      "order": 3
+    },
+    {
+      "title": "Coaching a first-time CEO through a year of fast growth",
+      "slug": "first-time-ceo-coaching",
+      "practice": "Leadership coaching",
+      "shortTitle": "First-time CEO, scale-up",
+      "client": "Brightpath Health",
+      "duration": "12 months",
+      "engagementLength": "12 months, fortnightly",
+      "practicesInvolved": "Leadership coaching",
+      "leadPartner": "daniel-brooks",
+      "summary": "Fortnightly coaching and two team offsites while the business doubled in size.",
+      "mainImage": "avenira-case-first-time-ceo-v2.webp",
+      "metrics": [
+        {
+          "value": "2×",
+          "label": "Team size"
+        },
+        {
+          "value": "6",
+          "label": "Senior hires"
+        },
+        {
+          "value": "24",
+          "label": "Coaching sessions"
+        }
+      ],
+      "results": [
+        {
+          "value": "2×",
+          "label": "Team size in twelve months"
+        },
+        {
+          "value": "6",
+          "label": "Senior hires made"
+        },
+        {
+          "value": "24",
+          "label": "One-to-one sessions"
+        },
+        {
+          "value": "92%",
+          "label": "Team engagement score"
+        }
+      ],
+      "story": "## The challenge\n\nA founder became CEO overnight when the company raised its first large round. The team was about to double and he had never managed managers.\n\n## Our approach\n\nWe agreed three priorities for the year and met every two weeks to work on real decisions, not theory.\n\n- Fortnightly one-to-one coaching on live decisions.\n- A hiring plan and interview process for six senior roles.\n- Two leadership offsites to agree goals and ways of working.\n\n<blockquote>“Having someone in my corner who had done it before made every hard call easier.”</blockquote>\n\n## The outcome\n\nThe team doubled, six senior hires joined and stayed, and the leadership team ended the year with an engagement score of 92%.\n\n## What we learned\n\nNew leaders do not need more frameworks. They need a calm place to think before the decisions that matter.\n",
+      "featuredOnHome": true,
+      "order": 4
+    },
+    {
+      "title": "An investor-ready plan that raised £1.8m for a clinic group",
+      "slug": "clinic-group-investor-plan",
+      "practice": "Business strategy",
+      "shortTitle": "Private clinic group",
+      "client": "Cedar Clinics",
+      "duration": "8 weeks",
+      "engagementLength": "8 weeks",
+      "practicesInvolved": "Strategy, Finance",
+      "leadPartner": "richard-hale",
+      "summary": "Built the financial model, investor story and pitch materials that took three clinics to a funded expansion.",
+      "mainImage": "avenira-case-clinic-group.webp",
+      "metrics": [
+        {
+          "value": "£1.8m",
+          "label": "Raised"
+        },
+        {
+          "value": "8 wks",
+          "label": "Plan to pitch"
+        },
+        {
+          "value": "4",
+          "label": "New clinics funded"
+        }
+      ],
+      "results": [
+        {
+          "value": "£1.8m",
+          "label": "Raised from two investors"
+        },
+        {
+          "value": "8 wks",
+          "label": "From first meeting to pitch"
+        },
+        {
+          "value": "4",
+          "label": "New clinics funded"
+        },
+        {
+          "value": "3 yrs",
+          "label": "Detailed financial model"
+        }
+      ],
+      "story": "## The challenge\n\nCedar ran three profitable clinics and wanted to open four more. Banks were cautious and the founders had never pitched to investors.\n\n## Our approach\n\nWe built the plan the way an investor would read it: the market, the numbers and the people, in that order.\n\n- A three-year financial model with clear assumptions.\n- A short investor story and a ten-slide pitch.\n- Practice sessions with two friendly investors before the real meetings.\n\n<blockquote>“The plan answered questions before investors had a chance to ask them.”</blockquote>\n\n## The outcome\n\nCedar raised £1.8m from two investors within four months of the first pitch, enough to fund four new clinics.\n\n## What we learned\n\nInvestors fund clarity. A simple model everyone understands beats a complex one nobody trusts.\n",
+      "featuredOnHome": false,
+      "order": 5
+    },
+    {
+      "title": "Launching an independent consultancy in three months",
+      "slug": "independent-consultancy-launch",
+      "practice": "Personal & career",
+      "shortTitle": "Independent consultant",
+      "client": "Private client",
+      "duration": "3 months",
+      "engagementLength": "3 months, 8 sessions",
+      "practicesInvolved": "Personal & career",
+      "leadPartner": "sofia-marin",
+      "summary": "Turned twenty years of corporate experience into a clear offer, fair prices and a first set of paying clients.",
+      "mainImage": "avenira-case-consultancy-launch-v2.webp",
+      "metrics": [
+        {
+          "value": "3 mo",
+          "label": "To launch"
+        },
+        {
+          "value": "14",
+          "label": "Clients in year one"
+        },
+        {
+          "value": "8",
+          "label": "Coaching sessions"
+        }
+      ],
+      "results": [
+        {
+          "value": "3 mo",
+          "label": "From idea to first invoice"
+        },
+        {
+          "value": "14",
+          "label": "Clients in year one"
+        },
+        {
+          "value": "2×",
+          "label": "Previous salary in year two"
+        },
+        {
+          "value": "8",
+          "label": "Coaching sessions"
+        }
+      ],
+      "story": "## The challenge\n\nAfter a restructuring, an operations director wanted to work for herself but did not know what to sell or what to charge.\n\n## Our approach\n\nWe narrowed twenty years of experience down to one clear offer for one type of client.\n\n- A focused offer and three fixed-price packages.\n- A simple website and LinkedIn plan.\n- Scripts and practice for the first ten sales conversations.\n\n<blockquote>“I went from ‘I could do anything’ to ‘this is exactly what I do’, and clients finally understood it.”</blockquote>\n\n## The outcome\n\nShe invoiced her first client in month three and worked with fourteen clients in her first year.\n\n## What we learned\n\nThe narrower the offer, the faster the first sale.\n",
+      "featuredOnHome": false,
+      "order": 6
+    },
+    {
+      "title": "Succession planning for a family-owned manufacturer",
+      "slug": "family-manufacturer-succession",
+      "practice": "Leadership coaching",
+      "shortTitle": "Family manufacturer",
+      "client": "Holloway Engineering",
+      "duration": "18 months",
+      "engagementLength": "18 months",
+      "practicesInvolved": "Leadership, Strategy",
+      "leadPartner": "daniel-brooks",
+      "summary": "Designed an 18-month handover plan and coached three family successors into new leadership roles.",
+      "mainImage": "avenira-case-family-succession.webp",
+      "metrics": [
+        {
+          "value": "18 mo",
+          "label": "Handover plan"
+        },
+        {
+          "value": "3",
+          "label": "Successors coached"
+        },
+        {
+          "value": "0",
+          "label": "Key staff lost"
+        }
+      ],
+      "results": [
+        {
+          "value": "18 mo",
+          "label": "Structured handover"
+        },
+        {
+          "value": "3",
+          "label": "Successors coached"
+        },
+        {
+          "value": "0",
+          "label": "Key staff lost"
+        },
+        {
+          "value": "+9%",
+          "label": "Revenue during handover"
+        }
+      ],
+      "story": "## The challenge\n\nThe founder of a 60-year-old manufacturer wanted to step back, but three family members each expected to run the business.\n\n## Our approach\n\nWe separated family decisions from business decisions and gave each successor a clear role to grow into.\n\n- An 18-month handover plan with clear milestones.\n- Individual coaching for each of the three successors.\n- A family charter agreed by everyone at the table.\n\n<blockquote>“We kept the business and we kept the family. That was all we asked for.”</blockquote>\n\n## The outcome\n\nThe handover finished on time, no key staff left and revenue grew by 9% during the transition.\n\n## What we learned\n\nSuccession is a people project first and a legal project second.\n",
+      "featuredOnHome": false,
+      "order": 7
+    }
+  ],
+  "insights": [
+    {
+      "title": "Why most business plans gather dust — and how to make yours stick",
+      "slug": "why-business-plans-gather-dust",
+      "practice": "Business strategy",
+      "excerpt": "Five habits of the owners whose plans are still guiding decisions years later.",
+      "readTime": "8 min read",
+      "publishDate": "2026-10-02",
+      "mainImage": "avenira-insight-1-v2.webp",
+      "author": "richard-hale",
+      "body": "## The plan-on-the-shelf problem\n\nMost business plans look good on the day they are finished. The numbers add up, the team is pleased and the document goes into a shared folder. Then, a few months later, daily pressures take over and nobody opens it again.\n\nWe looked back at plans we have helped owners write since 2009. Many had stopped shaping real decisions within a year. How long or polished the plan was made almost no difference to whether it was used.\n\n<blockquote>“A plan that nobody looks at on a Monday morning is just a wish list.” Richard Hale, partner</blockquote>\n\n## Five habits of plans that work\n\nThe plans that kept guiding the business all did the same five things, whatever the sector or size:\n\n- Every goal had a named owner and a date, not just a heading.\n- The plan fitted on a page or two, so people actually read it.\n- The first 90 days of actions were written down before the plan was signed off.\n- A short monthly review kept going for at least a year.\n- The team helped write the plan, so they believed in it.\n\n<figure class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\"><div><img src=\"seed:avenira-service-operations.webp\" alt=\"Owner and team reviewing their plan around a table\"></div><figcaption>A monthly plan review, twelve months after the plan was agreed.</figcaption></figure>\n\n## Where to start\n\nIf you already have a plan, start with ownership. List every goal, put a name and a date next to it, and see how many are left unowned. That list shows you where the plan is most likely to stall.\n",
+      "featured": true
+    },
+    {
+      "title": "Running a small leadership team that actually ships",
+      "slug": "small-leadership-team-that-ships",
+      "practice": "Leadership coaching",
+      "excerpt": "Five simple rituals we see in the small leadership teams that get the most done.",
+      "readTime": "6 min read",
+      "publishDate": "2026-09-24",
+      "mainImage": "avenira-insight-leadership-team.webp",
+      "author": "daniel-brooks",
+      "body": "## Busy is not the same as moving\n\nSmall leadership teams are often full of capable people who are all busy and still feel stuck. Meetings run long, decisions wait and the same topics come back every week.\n\n<blockquote>“The best teams we coach do fewer things, finish them and say so out loud.”</blockquote>\n\n## Five rituals that keep teams shipping\n\nThe teams that get the most done tend to share a handful of simple habits:\n\n- A 30-minute weekly meeting with a fixed agenda.\n- One owner for every decision, named before the meeting ends.\n- Three numbers everyone checks every Monday.\n- A short written update instead of a status meeting.\n- A monthly look back at what was finished, not just started.\n\n## Try one ritual this month\n\nPick the ritual that feels easiest and run it for four weeks. Small, repeated habits change a team faster than a big reorganisation.\n",
+      "featured": true
+    },
+    {
+      "title": "A 90-day plan for your next career move",
+      "slug": "90-day-career-move-plan",
+      "practice": "Personal & career",
+      "excerpt": "How to map your options, test them quickly and move with confidence — with a simple weekly plan.",
+      "readTime": "7 min read",
+      "publishDate": "2026-09-18",
+      "mainImage": "avenira-insight-career-plan.webp",
+      "author": "sofia-marin",
+      "body": "## Why career moves stall\n\nMost people know they want a change long before they make one. The problem is rarely ambition. It is the lack of a clear, small next step.\n\n<blockquote>“Treat your career move like a project, with a start date, a plan and someone to report to.”</blockquote>\n\n## A simple 90-day plan\n\nWe break the 90 days into three short phases:\n\n- Weeks 1–4: map your options and talk to five people in each.\n- Weeks 5–8: test one option with a small project or course.\n- Weeks 9–12: tell a clear story and start applying.\n\n## Your first week\n\nThis week, write down three roles you would genuinely enjoy and one person you could ask about each. That list is the start of your plan.\n",
+      "featured": true
+    },
+    {
+      "title": "Cash flow for owners: the five numbers to check every Monday",
+      "slug": "cash-flow-five-numbers",
+      "practice": "Operations & finance",
+      "excerpt": "Lead from facts, not hunches: a short weekly habit that keeps owners calm and in control.",
+      "readTime": "6 min read",
+      "publishDate": "2026-09-10",
+      "mainImage": "avenira-insight-cash-flow.webp",
+      "author": "omar-haddad",
+      "body": "## Profit is not cash\n\nMany profitable businesses still run short of cash. Invoices go out late, customers pay slowly and costs land before income does.\n\n<blockquote>“Fifteen minutes on a Monday saves fifteen sleepless nights a year.”</blockquote>\n\n## The five Monday numbers\n\nThese five numbers give most owners a clear weekly view:\n\n- Cash in the bank today.\n- Money owed to you, and how overdue it is.\n- Bills due in the next four weeks.\n- Sales booked for the next month.\n- Cash forecast for the next thirteen weeks.\n\n## Make it a habit\n\nPut the five numbers on one page and look at them every Monday at the same time. Within a month you will spot problems weeks earlier.\n",
+      "featured": false
+    },
+    {
+      "title": "When to hire your first manager",
+      "slug": "when-to-hire-first-manager",
+      "practice": "Operations & finance",
+      "excerpt": "The signs you have outgrown doing it all yourself, and how to plan the role so it works.",
+      "readTime": "5 min read",
+      "publishDate": "2026-08-28",
+      "mainImage": "avenira-insight-first-manager.webp",
+      "author": "omar-haddad",
+      "body": "## The signs you need help\n\nMost owners wait too long to hire a manager. By the time they do, they are tired, the team is stretched and nobody has time to help the new person settle in.\n\n<blockquote>“Hire the manager before you are desperate, not after.”</blockquote>\n\n## Planning the role\n\nA good first manager role is clear from day one:\n\n- A short list of decisions they own completely.\n- Two or three numbers they are responsible for.\n- A weekly check-in with you for the first three months.\n\n## Making the first months count\n\nSpend the first month working side by side, then step back one area at a time. Trust grows from small handovers.\n",
+      "featured": false
+    },
+    {
+      "title": "Pricing with confidence: raise prices without losing clients",
+      "slug": "raise-prices-without-losing-clients",
+      "practice": "Business strategy",
+      "excerpt": "How to protect your margin with clear reasons, good timing and honest conversations.",
+      "readTime": "6 min read",
+      "publishDate": "2026-08-14",
+      "mainImage": "avenira-service-operations.webp",
+      "author": "richard-hale",
+      "body": "## Why owners avoid price rises\n\nMany owners have not raised prices in years, even as their own costs have risen. The fear of losing clients is usually much bigger than the real risk.\n\n<blockquote>“Clients rarely leave over a fair, well-explained price rise. They leave over surprises.”</blockquote>\n\n## A calm way to raise prices\n\nThe price rises that go smoothly share a few traits:\n\n- Give at least 60 days’ notice.\n- Explain the reason in one or two sentences.\n- Offer a choice, such as a smaller package at the old price.\n\n## What to say\n\nStart with your newest clients and your least profitable work. Most owners are surprised how few clients even comment.\n",
+      "featured": false
+    },
+    {
+      "title": "From good manager to trusted leader in your first year",
+      "slug": "good-manager-to-trusted-leader",
+      "practice": "Leadership coaching",
+      "excerpt": "A personal plan for the habits, feedback and confidence a new role asks of you.",
+      "readTime": "7 min read",
+      "publishDate": "2026-07-30",
+      "mainImage": "avenira-insight-trusted-leader.webp",
+      "author": "daniel-brooks",
+      "body": "## A different job\n\nA promotion into leadership changes the job more than people expect. What made you a great manager is not always what makes you a trusted leader.\n\n<blockquote>“Trust is built in small, consistent moments, not big speeches.”</blockquote>\n\n## Habits that build trust\n\nNew leaders who earn trust quickly tend to:\n\n- Keep every small promise, especially early on.\n- Explain the reasons behind decisions.\n- Spend time with people one to one, not just in meetings.\n\n## Ask for feedback early\n\nAfter 90 days, ask three people what you should start, stop and continue. Act on one thing from each answer.\n",
+      "featured": false
+    }
+  ]
+}

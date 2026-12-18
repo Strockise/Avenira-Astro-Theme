@@ -1,0 +1,27 @@
+---
+/** Closing call to action shown at the end of most pages. */
+import Button from "@/components/ui/Button.astro";
+import { linkAttrs } from "@/lib/utils";
+
+interface Props {
+  text?: string;
+}
+
+const { text = "Book a free 30-minute call with a consultant. No pitch deck, just an honest conversation about where you are and where you want to go." } = Astro.props;
+---
+
+<section data-parallax="true" class="panel cta-panel"><img src="/images/avenira-cta-consultants-v2.webp" loading="lazy" sizes="(max-width: 479px) 97vw, (max-width: 767px) 98vw, (max-width: 991px) 62vw, (max-width: 1919px) 63vw, 64vw" srcset="/images/avenira-cta-consultants-v2-p-500.webp 500w, /images/avenira-cta-consultants-v2-p-800.webp 800w, /images/avenira-cta-consultants-v2-p-1080.webp 1080w, /images/avenira-cta-consultants-v2.webp 1600w" alt="Two Avenira consultants reviewing a document in warm morning light" class="cta-image">
+  <div class="cta-overlay"></div>
+  <div data-reveal="stagger" class="cta-content">
+    <div class="cta-trust">
+      <p>Trusted by 1,200+ clients</p>
+      <div class="avatar-stack"><img src="/images/avenira-avatar-client-1.webp" loading="lazy" alt="Client in a grey suit and white shirt" class="avatar-stack-image"><img src="/images/avenira-avatar-client-2.webp" loading="lazy" alt="Fair-haired client in a dark jacket and open-collar shirt" class="avatar-stack-image"><img src="/images/avenira-avatar-client-3.webp" loading="lazy" alt="Silver-haired senior client in a navy suit" class="avatar-stack-image"></div>
+    </div>
+    <h2 class="heading-style-h2 cta-heading">Let’s make your next big decision the obvious one</h2>
+    <p class="cta-text">{text}</p>
+    <div class="button-group cta-buttons">
+      <Button href="/contact" text="Book a call" instance={["e66e0344-8581-03af-1296-bdf5048e1233", "54eae15e-186e-66c9-b742-d5d95e38f293"]} />
+      <a {...linkAttrs("/pricing", Astro.url.pathname, "text-link")}>See ways to work with us</a>
+    </div>
+  </div>
+</section>

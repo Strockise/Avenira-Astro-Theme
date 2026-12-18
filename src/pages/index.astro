@@ -1,0 +1,27 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import site from "@/config/site.json";
+import Hero from "@/components/sections/home/Hero.astro";
+import About from "@/components/sections/home/About.astro";
+import Services from "@/components/sections/home/Services.astro";
+import Approach from "@/components/sections/home/Approach.astro";
+import Values from "@/components/sections/home/Values.astro";
+import Cases from "@/components/sections/home/Cases.astro";
+import Testimonials from "@/components/sections/home/Testimonials.astro";
+import Pricing from "@/components/sections/home/Pricing.astro";
+import Insights from "@/components/sections/home/Insights.astro";
+import Cta from "@/components/sections/shared/Cta.astro";
+---
+
+<BaseLayout page="home" title={site.homeTitle} rawTitle description={site.description}>
+  <Hero />
+  <About />
+  <Services />
+  <Approach />
+  <Values />
+  <Cases />
+  <Testimonials />
+  <Pricing />
+  <Insights />
+  <Cta />
+</BaseLayout>

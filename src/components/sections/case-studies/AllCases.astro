@@ -1,0 +1,27 @@
+---
+/** Case studies "All case studies": every case study, in order (Strapi). */
+import CaseCard from '@/components/cms/CaseCard.astro';
+import { getCases } from '@/lib/cms';
+
+const cases = await getCases();
+---
+
+<section class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div data-reveal="fade-up" class="list-head">
+        <h2 class="list-title">All case studies</h2>
+      </div>
+      <div class="w-dyn-list">
+        <div data-reveal="stagger" role="list" class="case-cards w-dyn-items">
+          {cases.map((item) => <CaseCard item={item} />)}
+        </div>
+        {cases.length === 0 && (
+            <div class="w-dyn-empty">
+              <div>No items found.</div>
+            </div>
+          )}
+      </div>
+    </div>
+  </div>
+</section>

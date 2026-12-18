@@ -1,0 +1,32 @@
+---
+/** Grid of documentation cards (title, one or more paragraphs, optional link). */
+export interface DocCard {
+  title: string;
+  text: string[];
+  link?: { label: string; href: string };
+}
+
+interface Props {
+  cards: DocCard[];
+}
+
+const { cards } = Astro.props;
+---
+
+<section class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div data-reveal="stagger" class="doc-grid">
+        {cards.map((card) => (
+          <div class="doc-card">
+            <h2 class="doc-card-title">{card.title}</h2>
+            {card.text.map((paragraph) => <p class="doc-card-text">{paragraph}</p>)}
+            {card.link && (
+              <a href={card.link.href} class="doc-link">{card.link.label}</a>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

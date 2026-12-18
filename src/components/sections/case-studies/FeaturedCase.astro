@@ -1,0 +1,51 @@
+---
+/** Case studies "Featured case": the first case study in order (Strapi). */
+import Button from '@/components/ui/Button.astro';
+import { caseUrl, getCases } from '@/lib/cms';
+
+const featured = (await getCases()).slice(0, 1);
+---
+
+<section class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div class="w-dyn-list">
+        <div role="list" class="w-dyn-items">
+          {featured.map((item, i) => (
+            <div data-reveal="fade-up" role="listitem" class="feature w-dyn-item">
+              <div class="feature-media">{item.data.mainImage && <img src={item.data.mainImage.src} loading="lazy" alt={item.data.title} class="feature-image" />}
+                <div class="chip is-dark is-overlay">Featured case</div>
+              </div>
+              <div class="feature-body">
+                <div class="pill-eyebrow is-dark">
+                  <div class="pill-eyebrow-dot is-dark"></div>
+                  <div class="pill-eyebrow-text">{item.data.practice}</div>
+                  <div class="feature-eyebrow-sep">·</div>
+                  <div class="pill-eyebrow-text">{item.data.duration}</div>
+                </div>
+                <h2 class="feature-title">{item.data.title}</h2>
+                <p class="feature-text">{item.data.summary}</p>
+                <div class="feature-stats">
+                  {item.data.metrics.map((metric) => (
+                    <div class="feature-stat">
+                      <div class="feature-stat-value">{metric.value}</div>
+                      <div class="feature-stat-label">{metric.label}</div>
+                    </div>
+                  ))}
+                </div>
+                <div class="feature-button">
+                  <Button href={caseUrl(item)} text="Read the case" instance={[`36935928-96bc-af39-872b-4971b95c275d_instance-${i}`]} />
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        {featured.length === 0 && (
+          <div class="w-dyn-empty">
+            <div>No items found.</div>
+          </div>
+        )}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,34 @@
+---
+/** "Related reading": other insights, newest first (Strapi). */
+import InsightCard from '@/components/cms/InsightCard.astro';
+import { getRelatedInsights, type Insight } from '@/lib/cms';
+
+interface Props {
+  item: Insight;
+}
+
+const posts = await getRelatedInsights(Astro.props.item);
+---
+
+<section class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div data-reveal="fade-up" class="list-head">
+        <h2 class="list-title">Related reading</h2>
+        <div class="list-head-link">
+          <a href="/insights" class="text-link">All insights</a>
+        </div>
+      </div>
+      <div class="w-dyn-list">
+        <div data-reveal="stagger" role="list" class="case-cards w-dyn-items">
+          {posts.map((item) => <InsightCard item={item} />)}
+        </div>
+        {posts.length === 0 && (
+          <div class="w-dyn-empty">
+            <div>No items found.</div>
+          </div>
+        )}
+      </div>
+    </div>
+  </div>
+</section>

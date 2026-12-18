@@ -1,0 +1,68 @@
+{
+  "name": "Avenira",
+  "titleSuffix": "Avenira Astro Theme",
+  "homeTitle": "Avenira - Consulting & Coaching Astro Theme",
+  "description": "Avenira is a consulting Astro theme for business and personal advisers: services, case studies, insights, pricing and booking, with Case Studies and Insights managed in Strapi.",
+  "ogImage": "/images/OG-Image.webp",
+  "ogImageAlt": "Avenira consulting and coaching theme",
+  "lang": "en",
+  "navigation": [
+    { "name": "Home", "url": "/" },
+    { "name": "About", "url": "/about" },
+    { "name": "Services", "url": "/services" },
+    { "name": "Insights", "url": "/insights" },
+    { "name": "Pricing", "url": "/pricing" }
+  ],
+  "headerButton": { "name": "Book a call", "url": "/contact" },
+  "footer": {
+    "text": "Independent business and personal consulting for owners, leaders and professionals who want clarity, momentum and results they can measure.",
+    "newsletter": {
+      "label": "Subscribe to our monthly briefing",
+      "placeholder": "enter your email address",
+      "button": "Submit",
+      "success": "Thanks, you are subscribed to the monthly briefing.",
+      "error": "Something went wrong. Please check your email address and try again."
+    },
+    "columns": [
+      {
+        "title": "Company",
+        "links": [
+          { "name": "About", "url": "/about" },
+          { "name": "Pricing", "url": "/pricing" },
+          { "name": "Case studies", "url": "/case-studies" },
+          { "name": "Insights", "url": "/insights" }
+        ],
+        "social": true
+      },
+      {
+        "title": "Utility",
+        "links": [
+          { "name": "Style Guide", "url": "/style-guide" },
+          { "name": "Licenses", "url": "/licenses" },
+          { "name": "Instructions", "url": "/instructions" },
+          { "name": "Changelog", "url": "/changelog" }
+        ]
+      }
+    ],
+    "legalLinks": [{ "name": "404", "url": "/404" }],
+    "copyright": "© 2026 All rights reserved. Powered by",
+    "credits": { "name": "Astro", "url": "https://astro.build" }
+  },
+  "contact": {
+    "title": "Contact",
+    "email": "hello@example.com",
+    "phone": "+1 (212) 555-0147",
+    "phoneHref": "tel:+12125550147",
+    "offices": "New York · Chicago · San Francisco"
+  },
+  "social": [
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/" },
+    { "name": "X", "icon": "x", "url": "https://x.com/" },
+    { "name": "YouTube", "icon": "youtube", "url": "https://www.youtube.com/" }
+  ],
+  "cookie": {
+    "text": "Our website uses cookies to improve your experience. By continuing, you agree to their use.",
+    "button": "Accept cookies"
+  },
+  "preloader": { "word": "Avenira", "tag": "Consulting and coaching" }
+}

@@ -1,0 +1,37 @@
+---
+/** Case study card (Case studies page and "More case studies"): image, practice chip, title, first two metrics. */
+import { caseUrl, type Case } from '@/lib/cms';
+
+interface Props {
+  item: Case;
+}
+
+const { item } = Astro.props;
+const href = caseUrl(item);
+---
+
+<div role="listitem" class="w-dyn-item">
+  <div class="ccard">
+    <a href={href} class="ccard-media-link w-inline-block">
+      <div class="ccard-media">{item.data.mainImage && <img src={item.data.mainImage.src} loading="lazy" aria-label="ccard-image" alt={item.data.title} class="ccard-image" />}
+        <div aria-label="chip" class="chip is-overlay">{item.data.practice}</div>
+        <div class="ccard-go">
+          <div class="ccard-go-icon"><svg aria-hidden="true" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7" stroke="currentColor" fill="none" viewBox="0 0 16 16" height="100%" width="100%">
+              <path d="M4.5 11.5l7-7M5.5 4.5h6v6"></path>
+            </svg></div>
+        </div>
+      </div>
+    </a>
+    <a href={href} class="ccard-title-link w-inline-block">
+      <h3 aria-label="ccard-title" class="ccard-title">{item.data.title}</h3>
+    </a>
+    <div class="ccard-meta">
+      {item.data.metrics.slice(0, 2).map((metric) => (
+        <div class="ccard-meta-item">
+          <div class="ccard-meta-value">{metric.value}</div>
+          <div>{metric.label}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</div>

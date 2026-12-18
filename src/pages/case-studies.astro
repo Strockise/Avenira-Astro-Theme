@@ -1,0 +1,16 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/sections/case-studies/Hero.astro';
+import FeaturedCase from '@/components/sections/case-studies/FeaturedCase.astro';
+import AllCases from '@/components/sections/case-studies/AllCases.astro';
+import Logos from '@/components/sections/case-studies/Logos.astro';
+import Cta from '@/components/sections/shared/Cta.astro';
+---
+
+<BaseLayout page="case-studies" title="Case Studies" description="Real client stories from Avenira: growth plans, cash-flow fixes, leadership coaching and career moves, each told in the client's own numbers and results.">
+  <Hero />
+  <FeaturedCase />
+  <AllCases />
+  <Logos />
+  <Cta />
+</BaseLayout>

@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "insights",
+  "info": {
+    "singularName": "insight",
+    "pluralName": "insights",
+    "displayName": "Insight",
+    "description": "Articles on /insights, /insights/[slug] and the Home page. Lists are sorted by Publish date, newest first."
+  },
+  "options": { "draftAndPublish": true },
+  "pluginOptions": {},
+  "attributes": {
+    "title": { "type": "string", "required": true, "maxLength": 160 },
+    "slug": { "type": "uid", "targetField": "title", "required": true },
+    "practice": { "type": "string", "required": true, "maxLength": 60 },
+    "excerpt": { "type": "text", "required": true, "maxLength": 300 },
+    "readTime": { "type": "string", "required": true, "maxLength": 20 },
+    "publishDate": { "type": "date", "required": true },
+    "mainImage": { "type": "media", "multiple": false, "required": true, "allowedTypes": ["images"] },
+    "author": { "type": "relation", "relation": "manyToOne", "target": "api::author.author", "inversedBy": "insights" },
+    "body": { "type": "richtext", "required": true },
+    "featured": { "type": "boolean", "default": false, "required": true }
+  }
+}

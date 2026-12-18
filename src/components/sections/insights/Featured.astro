@@ -1,0 +1,53 @@
+---
+/** Insights "Editor's pick": the newest featured insight (Strapi), with its author. */
+import Button from '@/components/ui/Button.astro';
+import { getAuthor, getFeaturedInsights, insightUrl } from '@/lib/cms';
+
+const picks = await Promise.all(
+  (await getFeaturedInsights(1)).map(async (item) => ({ item, author: await getAuthor(item.data.author) })),
+);
+---
+
+<section class="panel">
+  <div class="panel-padding">
+    <div class="container-main">
+      <div class="w-dyn-list">
+        <div role="list" class="w-dyn-items">
+          {picks.map(({ item, author }, i) => (
+            <div data-reveal="fade-up" role="listitem" class="feature w-dyn-item">
+              <div class="feature-media">{item.data.mainImage && <img src={item.data.mainImage.src} loading="lazy" alt={item.data.title} class="feature-image" />}
+                <div class="chip is-dark is-overlay">Editor’s pick</div>
+              </div>
+              <div class="feature-body">
+                <div class="pill-eyebrow is-dark">
+                  <div class="pill-eyebrow-dot is-dark"></div>
+                  <div class="pill-eyebrow-text">{item.data.practice}</div>
+                  <div class="feature-eyebrow-sep">·</div>
+                  <div class="pill-eyebrow-text">{item.data.readTime}</div>
+                </div>
+                <h2 class="feature-title">{item.data.title}</h2>
+                <p class="feature-text">{item.data.excerpt}</p>
+                {author && (
+                  <div class="feature-byline">{author.data.photo && <img src={author.data.photo.src} loading="lazy" alt={author.data.name} class="byline-image" />}
+                    <div class="byline-copy">
+                      <div class="byline-name">{author.data.name}</div>
+                      <div class="byline-role">{author.data.role}</div>
+                    </div>
+                  </div>
+                )}
+                <div class="feature-button">
+                  <Button href={insightUrl(item)} text="Read article" instance={[`778c4cc2-bf4a-6538-e6c1-e7257b447f34_instance-${i}`]} />
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+        {picks.length === 0 && (
+          <div class="w-dyn-empty">
+            <div>No items found.</div>
+          </div>
+        )}
+      </div>
+    </div>
+  </div>
+</section>

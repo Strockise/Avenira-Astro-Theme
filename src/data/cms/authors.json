@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "documentId": "seed2",
+    "name": "Richard Hale",
+    "slug": "richard-hale",
+    "role": "Partner, Business strategy",
+    "photo": {
+      "url": "/cms/avenira-partner-richard-hale.webp",
+      "alternativeText": "Richard Hale",
+      "width": null,
+      "height": null
+    }
+  },
+  {
+    "id": 2,
+    "documentId": "seed3",
+    "name": "Daniel Brooks",
+    "slug": "daniel-brooks",
+    "role": "Founding partner, Leadership",
+    "photo": {
+      "url": "/cms/avenira-founder-portrait-v2.webp",
+      "alternativeText": "Daniel Brooks",
+      "width": null,
+      "height": null
+    }
+  },
+  {
+    "id": 3,
+    "documentId": "seed4",
+    "name": "Sofia Marin",
+    "slug": "sofia-marin",
+    "role": "Partner, Personal & career",
+    "photo": {
+      "url": "/cms/avenira-avatar-team-2.webp",
+      "alternativeText": "Sofia Marin",
+      "width": null,
+      "height": null
+    }
+  },
+  {
+    "id": 4,
+    "documentId": "seed5",
+    "name": "Omar Haddad",
+    "slug": "omar-haddad",
+    "role": "Partner, Operations & finance",
+    "photo": {
+      "url": "/cms/avenira-avatar-team-3.webp",
+      "alternativeText": "Omar Haddad",
+      "width": null,
+      "height": null
+    }
+  }
+]

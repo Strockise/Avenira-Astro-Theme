@@ -1,0 +1,35 @@
+---
+/** Case study page: one page per case study in Strapi (/cases/<slug>). */
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/sections/case-detail/Hero.astro';
+import Results from '@/components/sections/case-detail/Results.astro';
+import Story from '@/components/sections/case-detail/Story.astro';
+import MoreCases from '@/components/sections/case-detail/MoreCases.astro';
+import Cta from '@/components/sections/shared/Cta.astro';
+import { getAuthor, getCases, type Case } from '@/lib/cms';
+
+export async function getStaticPaths() {
+  return (await getCases()).map((item) => ({ params: { slug: item.data.slug }, props: { item } }));
+}
+
+interface Props {
+  item: Case;
+}
+
+const { item } = Astro.props;
+const partner = await getAuthor(item.data.leadPartner);
+---
+
+<BaseLayout
+  page="case-detail"
+  title={item.data.title}
+  description={item.data.summary}
+  image={item.data.mainImage?.src}
+  imageAlt={item.data.mainImage ? item.data.title : undefined}
+>
+  <Hero item={item} partner={partner} />
+  <Results item={item} />
+  <Story item={item} partner={partner} />
+  <MoreCases item={item} />
+  <Cta />
+</BaseLayout>

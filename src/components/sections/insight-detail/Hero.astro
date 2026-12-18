@@ -1,0 +1,43 @@
+---
+/** Insight header: breadcrumbs, title, author byline with date, and main image. */
+import { formatDate, type Author, type Insight } from '@/lib/cms';
+
+interface Props {
+  item: Insight;
+  author?: Author;
+}
+
+const { item, author } = Astro.props;
+const { data } = item;
+---
+
+<header class="panel">
+  <div class="dhero">
+    <nav aria-label="Breadcrumb" class="breadcrumbs">
+      <a href="/" class="breadcrumb-link">Home</a>
+      <div aria-hidden="true">/</div>
+      <a href="/insights" class="breadcrumb-link">Insights</a>
+      <div aria-hidden="true">/</div>
+      <div aria-current="page" class="breadcrumb-current">{data.practice}</div>
+    </nav>
+    <div class="dhero-top">
+      <div class="dhero-copy">
+        <div data-hero="eyebrow" class="pill-eyebrow">
+          <div class="pill-eyebrow-dot"></div>
+          <div class="pill-eyebrow-text">{data.practice}</div>
+          <div class="feature-eyebrow-sep">·</div>
+          <div class="pill-eyebrow-text">{data.readTime}</div>
+        </div>
+        <h1 data-hero="title" class="page-hero-title is-detail">{data.title}</h1>
+      </div>
+      <div class="byline">{author?.data.photo && <img src={author.data.photo.src} loading="lazy" alt={author.data.name} class="byline-image" />}
+        <div class="byline-copy">
+          <div class="dmeta-value">{author?.data.name}</div>
+          <div class="dmeta-label">{author?.data.role}</div>
+          <div class="dmeta-label">{formatDate(data.publishDate)}</div>
+        </div>
+      </div>
+    </div>
+    <div data-parallax="true" data-hero="visual" class="dhero-media">{data.mainImage && <img src={data.mainImage.src} loading="lazy" alt={data.title} class="dhero-image" />}</div>
+  </div>
+</header>

@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_shared_stats",
+  "info": {
+    "displayName": "Stat",
+    "icon": "chartBubble",
+    "description": "A headline number and its label, e.g. \"3→11\" / \"Sites\"."
+  },
+  "options": {},
+  "attributes": {
+    "value": { "type": "string", "required": true, "maxLength": 24 },
+    "label": { "type": "string", "required": true, "maxLength": 80 }
+  }
+}

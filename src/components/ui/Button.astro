@@ -1,0 +1,43 @@
+---
+/**
+ * Primary button (arrow icon, text slides up on hover). The hover animation is defined
+ * in the interactions runtime for component 2adcf002…; `instance` keeps each button's
+ * hover independent from the others on the page.
+ */
+import { ixTarget } from '@/lib/utils';
+
+interface Props {
+  href: string;
+  text: string;
+  /** "on-dark" is the light button used on dark cards. */
+  variant?: 'base' | 'on-dark';
+  /** Instance path of this button (any IDs unique on the page). */
+  instance: string[];
+}
+
+const { href, text, variant = 'base', instance } = Astro.props;
+const COMPONENT = '2adcf002-ed72-e82a-06b8-78e5d9660865';
+const ON_DARK = 'dd46d984-4528-5cb3-952b-970e3fcb9bb1';
+const target = (suffix: string) => ixTarget(COMPONENT, `2adcf002-ed72-e82a-06b8-78e5d966${suffix}`, instance);
+const isOnDark = variant === 'on-dark';
+---
+
+<a
+  data-ix-target={target('0865')}
+  data-ix-component-id={COMPONENT}
+  data-ix-variant-state={isOnDark ? ON_DARK : 'base'}
+  href={href}
+  class={isOnDark ? `button w-variant-${ON_DARK} w-inline-block` : 'button w-inline-block'}
+>
+  <div class="button-text-mask">
+    <div data-ix-target={target('0867')} class="button-text">{text}</div>
+    <div aria-hidden="true" data-ix-target={target('0868')} class="button-text is-hover">{text}</div>
+  </div>
+  <div data-ix-target={target('0869')} class="button-icon-wrap">
+    <div data-ix-target={target('086a')} class="button-icon w-embed">
+      <svg width="100%" height="100%" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4.5 11.5l7-7M5.5 4.5h6v6"></path>
+      </svg>
+    </div>
+  </div>
+</a>
